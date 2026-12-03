@@ -67,7 +67,7 @@ We designed the application around a single-page view with a collapsible sidebar
     *   *Solution*: We configured buffered chunking and added a structured fallback script to return default data during API warm-up periods.
 
 ### Collaboration Story
-Our team used an API-first development process. We defined the TS models in [types/meeting.ts](file:///e:/GitHub-Repos/EchoCortex-Intelligence/types/meeting.ts) before writing any frontend or backend code. This decoupled approach allowed the frontend team to build layouts with mock data structures while the backend team worked on database schemas, controllers, and pipeline logic.
+Our team used an API-first development process. We defined the TS models in [types/meeting.ts](file:///e:/GitHub-Repos/Echovexel/types/meeting.ts) before writing any frontend or backend code. This decoupled approach allowed the frontend team to build layouts with mock data structures while the backend team worked on database schemas, controllers, and pipeline logic.
 
 ### Lessons Learned
 We learned that AI systems must be designed for network resilience. Relying solely on cloud databases introduces vulnerability to external outages. By implementing local-first memory fallbacks and database-independent sync logic, we ensured that users can capture and store critical meeting records under any network conditions.
@@ -142,7 +142,7 @@ Provides high-level visibility into institutional data velocity and system perfo
 *   **Transcript Word Cloud**: An interactive keywords grid featuring scale-on-hover micro-animations.
 *   **Operational Onboarding Handbook**: Step-by-step dashboard cards detailing audio ingestion, STT, and Compliance Vault retention.
 *   **Split-Screen Login**: An authentication panel featuring a neural lattice animation, clock widget, and login/registration inputs.
-*   **Local Branding Assets**: Served via [favicon.png](file:///e:/GitHub-Repos/EchoCortex-Intelligence/public/favicon.png) and [logo.png](file:///e:/GitHub-Repos/EchoCortex-Intelligence/public/logo.png).
+*   **Local Branding Assets**: Served via [favicon.png](file:///e:/GitHub-Repos/Echovexel/public/favicon.png) and [logo.png](file:///e:/GitHub-Repos/Echovexel/public/logo.png).
 
 ### 2. Delta Audit (Selective Session Comparison)
 Compares two ingested sessions side-by-side to track action item completion and changes in decisions.
@@ -275,7 +275,7 @@ Echo Cortex organizes its dependencies into logical application layers:
 | **Animation UI** | Framer Motion & GSAP | Controls transitions, workspace panels, and metric displays. |
 | **Style Tokens** | Vanilla CSS | Custom styling system using the stark high-contrast design theme. |
 | **Icons** | Lucide React | Provides vector icons for UI navigation and status indicators. |
-| **Application State** | React context hooks | Handles global data flow ([AuthContext](file:///e:/GitHub-Repos/EchoCortex-Intelligence/context/AuthContext.tsx) & [TeamContext](file:///e:/GitHub-Repos/EchoCortex-Intelligence/context/TeamContext.tsx)). |
+| **Application State** | React context hooks | Handles global data flow ([AuthContext](file:///e:/GitHub-Repos/Echovexel/context/AuthContext.tsx) & [TeamContext](file:///e:/GitHub-Repos/Echovexel/context/TeamContext.tsx)). |
 
 ### Core Frontend Library Configurations
 
@@ -391,15 +391,15 @@ echo/
 
 ### Frontend File Architecture Descriptions
 
-*   [App.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/App.tsx): Coordinates application routing and layouts. It imports page modules (such as `DeltaAudit`, `EntityGraph`, and `ComplianceVault`) and passes data through `AuthProvider`, `TeamProvider`, and `ThemeProvider`.
-*   [index.html](file:///e:/GitHub-Repos/EchoCortex-Intelligence/index.html): Defines the web interface metadata, imports design fonts (Inter & JetBrains Mono), loads Tailwind definitions, and declares the ES import maps.
-*   [index.css](file:///e:/GitHub-Repos/EchoCortex-Intelligence/index.css): Sets color tokens, typography rules, layout variables, scrollbar structures, and hover animations.
-*   [components/ui/Scene3D.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/components/ui/Scene3D.tsx): Renders the interactive 3D particle lattice that updates based on the user's focus and application state.
-*   [components/ui/AICompanion.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/components/ui/AICompanion.tsx): Provides an interactive panel for querying meeting transcripts using natural language.
-*   [components/audio/AudioRecorder.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/components/audio/AudioRecorder.tsx): Connects to the browser's audio capture APIs, displays recording state, and sends encoded audio to the ingestion backend.
-*   [pages/Admin.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/pages/Admin.tsx): Displays system configurations, active databases, file directories, and provides a panel for managing user access permissions.
-*   [pages/DeltaAudit.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/pages/DeltaAudit.tsx): Compares two transcripts side-by-side, displaying changes in action items and decision metrics.
-*   [pages/EntityGraph.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/pages/EntityGraph.tsx): Renders an interactive relationship graph mapping speakers to meeting segments using HTML5 Canvas.
+*   [App.tsx](file:///e:/GitHub-Repos/Echovexel/App.tsx): Coordinates application routing and layouts. It imports page modules (such as `DeltaAudit`, `EntityGraph`, and `ComplianceVault`) and passes data through `AuthProvider`, `TeamProvider`, and `ThemeProvider`.
+*   [index.html](file:///e:/GitHub-Repos/Echovexel/index.html): Defines the web interface metadata, imports design fonts (Inter & JetBrains Mono), loads Tailwind definitions, and declares the ES import maps.
+*   [index.css](file:///e:/GitHub-Repos/Echovexel/index.css): Sets color tokens, typography rules, layout variables, scrollbar structures, and hover animations.
+*   [components/ui/Scene3D.tsx](file:///e:/GitHub-Repos/Echovexel/components/ui/Scene3D.tsx): Renders the interactive 3D particle lattice that updates based on the user's focus and application state.
+*   [components/ui/AICompanion.tsx](file:///e:/GitHub-Repos/Echovexel/components/ui/AICompanion.tsx): Provides an interactive panel for querying meeting transcripts using natural language.
+*   [components/audio/AudioRecorder.tsx](file:///e:/GitHub-Repos/Echovexel/components/audio/AudioRecorder.tsx): Connects to the browser's audio capture APIs, displays recording state, and sends encoded audio to the ingestion backend.
+*   [pages/Admin.tsx](file:///e:/GitHub-Repos/Echovexel/pages/Admin.tsx): Displays system configurations, active databases, file directories, and provides a panel for managing user access permissions.
+*   [pages/DeltaAudit.tsx](file:///e:/GitHub-Repos/Echovexel/pages/DeltaAudit.tsx): Compares two transcripts side-by-side, displaying changes in action items and decision metrics.
+*   [pages/EntityGraph.tsx](file:///e:/GitHub-Repos/Echovexel/pages/EntityGraph.tsx): Renders an interactive relationship graph mapping speakers to meeting segments using HTML5 Canvas.
 
 ---
 
@@ -407,7 +407,7 @@ echo/
 
 This section provides technical details for key visual components in Echo Cortex.
 
-### 1. 3D Neural Lattice Backdrop ([components/ui/Scene3D.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/components/ui/Scene3D.tsx))
+### 1. 3D Neural Lattice Backdrop ([components/ui/Scene3D.tsx](file:///e:/GitHub-Repos/Echovexel/components/ui/Scene3D.tsx))
 Renders the animated particle structure representing the vector space.
 *   **Framework**: Three.js integrated via native Canvas frames.
 *   **Architecture**: Uses a particle mesh buffer geometry. Nodes are linked dynamically in the animation loop based on distance thresholds.
@@ -416,7 +416,7 @@ Renders the animated particle structure representing the vector space.
     *   `connectionDistance`: Renders linking lines for nodes within `1.5` units.
 *   **Styling**: Particle colors blend between neon green (`#00FF41`) and deep cortex cyan (`#00e5ff`).
 
-### 2. Audio Recorder Interface ([components/audio/AudioRecorder.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/components/audio/AudioRecorder.tsx))
+### 2. Audio Recorder Interface ([components/audio/AudioRecorder.tsx](file:///e:/GitHub-Repos/Echovexel/components/audio/AudioRecorder.tsx))
 Handles voice session capture on the client side.
 *   **APIs**: Uses the browser's native `MediaRecorder` API.
 *   **Parameters**:
@@ -424,17 +424,17 @@ Handles voice session capture on the client side.
     *   `sampleRate`: Set to `48000` Hz.
 *   **State Indicators**: Displays recording duration, active volume level metrics, and a dynamic waveform display.
 
-### 3. Canvas Relationship Graph ([pages/EntityGraph.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/pages/EntityGraph.tsx))
+### 3. Canvas Relationship Graph ([pages/EntityGraph.tsx](file:///e:/GitHub-Repos/Echovexel/pages/EntityGraph.tsx))
 Renders the interactive relationship graph.
 *   **Framework**: Built using the HTML5 2D Canvas context.
 *   **Physics Engine**: Implements a basic force-directed layout that positions nodes representing speakers and meeting segments dynamically.
 *   **Interactions**: Supports clicking nodes to focus on specific segments and zooming/panning across the canvas.
 
-### 4. Horizontal Ingestion Timeline ([components/Timeline.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/components/Timeline.tsx))
+### 4. Horizontal Ingestion Timeline ([components/Timeline.tsx](file:///e:/GitHub-Repos/Echovexel/components/Timeline.tsx))
 *   **React Props**: Accepts `segments: TranscriptSegment[]` and `onNodeClick: (segmentId: string) => void`.
 *   **Behavior**: Maps speaker nodes along a chronological grid. Highlights key segments containing action items or decisions with neon-bordered containers.
 
-### 5. Chat Interface ([components/chat/ChatWithNotes.tsx](file:///e:/GitHub-Repos/EchoCortex-Intelligence/components/chat/ChatWithNotes.tsx))
+### 5. Chat Interface ([components/chat/ChatWithNotes.tsx](file:///e:/GitHub-Repos/Echovexel/components/chat/ChatWithNotes.tsx))
 *   **State Management**: Coordinates the chat input and history.
 *   **Behavior**: Submits chat requests to `/api/meetings/chat` and streams the parsed markdown output from the Gemini LLM.
 
@@ -787,7 +787,7 @@ Echo Cortex implements a dual-tier storage strategy to ensure high availability 
 
 ### 1. MongoDB Mongoose Schemas
 
-#### Meeting Schema ([models/meeting.model.ts](file:///e:/GitHub-Repos/EchoCortex-Intelligence/backend/src/models/meeting.model.ts))
+#### Meeting Schema ([models/meeting.model.ts](file:///e:/GitHub-Repos/Echovexel/backend/src/models/meeting.model.ts))
 ```typescript
 import mongoose, { Document, Schema } from 'mongoose';
 
@@ -816,7 +816,7 @@ const meetingSchema = new Schema<IMeeting>({
 export const Meeting = mongoose.model<IMeeting>('Meeting', meetingSchema);
 ```
 
-#### User Schema ([models/user.model.ts](file:///e:/GitHub-Repos/EchoCortex-Intelligence/backend/src/models/user.model.ts))
+#### User Schema ([models/user.model.ts](file:///e:/GitHub-Repos/Echovexel/backend/src/models/user.model.ts))
 ```typescript
 import mongoose, { Document, Schema } from 'mongoose';
 
